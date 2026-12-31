@@ -1,0 +1,33 @@
+.project-card-link { text-decoration: none; color: inherit; }
+.project-card {
+  background: linear-gradient(180deg,#0f1724,#0b1220);
+  border: 1px solid rgba(255,255,255,0.04);
+  padding: 16px;
+  border-radius: 8px;
+  margin: 8px;
+  width: 320px;
+  box-shadow: 0 6px 18px rgba(2,6,23,0.6);
+}
+.project-card-header{display:flex;justify-content:space-between;align-items:center}
+.project-card-title{font-size:18px;margin:0;color:#e6eef8}
+.project-card-reputation{font-size:12px;color:#9fb1cc}
+.project-card-brief{color:#bfcbd9;margin:8px 0}
+.project-card-meta{display:flex;justify-content:space-between;color:#9aa7b8;font-size:13px}
+.project-card-tags{margin-top:10px}
+.project-tag{display:inline-block;background:#162434;color:#9fb1cc;padding:4px 8px;border-radius:999px;margin-right:6px;font-size:12px}
+
+.projects-market{padding:24px}
+.market-header h1{color:#eef1f8;margin:0}
+.market-sub{color:#9aa0ac;margin-top:6px}
+.projects-grid{display:flex;flex-wrap:wrap;margin-top:16px}
+
+.project-page{padding:24px;color:#eef1f8}
+.project-hero{background:linear-gradient(90deg,#071026,#081424);padding:20px;border-radius:8px}
+.project-hero h1{margin:0}
+.project-hero-meta{margin-top:10px;color:#9aa7b8}
+.project-section{margin-top:18px}
+.members-grid{display:flex;flex-wrap:wrap;gap:10px}
+.member-card{display:flex;align-items:center;background:#071020;padding:8px;border-radius:8px;width:220px}
+.member-avatar{width:40px;height:40px;border-radius:50%;background:#0b2540;color:#d9eefb;display:flex;align-items:center;justify-content:center;margin-right:8px}
+.achievement-item{padding:8px 0;border-bottom:1px solid rgba(255,255,255,0.03)}
+.btn{display:inline-block;padding:8px 12px;background:#0b4a74;color:#fff;border-radius:6px;text-decoration:none}

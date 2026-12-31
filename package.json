@@ -1,0 +1,32 @@
+{
+  "name": "cis-app",
+  "version": "1.0.0",
+  "description": "创想社 Creative Ideas (CIS) - 大学生跨专业合作平台",
+  "main": "app.js",
+  "scripts": {
+    "dev": "vite",
+    "dev:react": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "echo '启动应用: 打开 index.html 或使用开发服务器'"
+  },
+  "keywords": [
+    "supabase",
+    "authentication",
+    "project-matching"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@supabase/supabase-js": "^2.39.0",
+    "animate.css": "^4.1.1",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-markdown": "^10.1.0",
+    "react-router-dom": "^7.9.6"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.1.1",
+    "vite": "^7.2.4"
+  }
+}

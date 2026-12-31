@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>创想社 CIS - React 版本</title>
+    <!-- Google Fonts 已移除：国内访问不可达，会阻塞首屏渲染。字体回退到 system-ui。 -->
+  </head>
+  <body>
+    <div id="root"></div>
+    <!-- Supabase is initialized via the ESM client imported in application code.
+         Legacy CDN and global config are no longer required and were causing
+         network errors when the CDN was unreachable. If you need the
+         window.supabaseClient fallback, uncomment the following lines and
+         make sure the CDN is accessible. -->
+    <!--
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="/supabase-config.js"></script>
+    -->
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
